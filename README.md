@@ -1,6 +1,5 @@
 # Mortgage Default Timing: Survival Analysis on Freddie Mac Loan-Level Data
 
-## 📓 Open in Google Colab
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ranitbanerjee92/mortgage-default-survival/blob/main/notebooks/mortgage_default_survival.ipynb)
 
