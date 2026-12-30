@@ -30,7 +30,7 @@ Most credit-risk portfolio projects train a yes/no default classifier on a ready
 
 | Effect of the COVID-relief adjustment | Calibration of the Cox model (60 months) |
 |---|---|
-| ![Original vs adjusted definition](images/km_original_vs_adjusted.png) | ![Calibration](images/calibration.png) |
+| ![Original vs adjusted definition](images/km_original_vs_adjusted.png) | ![Calibration](images/caliberation.png) |
 
 ---
 
