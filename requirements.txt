@@ -1,0 +1,12 @@
+# Analysis was run on Google Colab (Python 3.13). Versions seen there:
+# scikit-survival 0.28.0, scikit-learn 1.9.1, PyTorch 2.14.1 (CPU).
+# Other packages are left unpinned; pin them if you need an exact environment.
+pandas
+numpy
+pyarrow            # parquet files used to save intermediate tables
+matplotlib
+seaborn
+lifelines          # Kaplan-Meier, Aalen-Johansen, Cox model, log-rank tests
+scikit-survival    # gradient boosting for survival data
+scikit-learn
+torch              # neural network with a hand-written Cox loss
