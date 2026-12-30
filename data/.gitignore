@@ -1,0 +1,9 @@
+data/raw/
+data/processed/
+*.parquet
+*.zip
+sample_orig_*.txt
+sample_perf_*.txt
+.ipynb_checkpoints/
+__pycache__/
+.DS_Store
